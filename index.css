@@ -119,8 +119,7 @@ menu a.atual {
     color: var(--branco);
     font-weight: 700;
     text-decoration: none;
-    padding-block: 16px;
-    padding-inline: 28px;
+    padding: 16px, 28px;
     border: none;
     font-family: var(--fonte-texto);
     font-size: 17px;
@@ -203,7 +202,7 @@ menu a.atual {
 }
 
 .passo-numero {
-    font-family: var(--fonte-cartaz);
+    font-family:var(--fonte-cartaz);
     font-size: 96px;
     font-weight: 900;
     line-height: 1;
